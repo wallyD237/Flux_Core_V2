@@ -1,0 +1,6 @@
+{
+  "name": "Flux Core: Node Balancer",
+  "description": "A high-stakes cloud infrastructure logic game. Balance the Flux Core's load between 3 and 8 GW to maintain system stability and earn uptime credits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
